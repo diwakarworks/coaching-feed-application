@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import FeedList from "../app/components/FeedList";
-import Navbar from "./components/Navbar";
+import FeedList from "../app/components/FeedList"
 import { Feed, getFeeds } from "../app/services/api";
 import socket from "../app/services/socket";
 
@@ -35,11 +34,6 @@ export default function HomePage() {
         <div className="absolute -top-32 -left-32 w-[500px] h-[500px] bg-indigo-700/20 rounded-full blur-[120px]" />
         <div className="absolute top-1/2 -right-40 w-[400px] h-[400px] bg-violet-600/15 rounded-full blur-[100px]" />
         <div className="absolute bottom-0 left-1/3 w-[300px] h-[300px] bg-sky-700/10 rounded-full blur-[80px]" />
-      </div>
-
-      {/* Navbar */}
-      <div className="relative z-10">
-        <Navbar />
       </div>
 
       <main className="relative z-10 max-w-5xl mx-auto px-6 py-12">
